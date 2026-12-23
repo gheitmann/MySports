@@ -1,0 +1,10 @@
+﻿<extension_settings>
+	<disable_entry>
+		<setting entryname="plugins" name="MySports" displayname="Plugin Enabled" defaultvalue="yes" type="string" listvalues="yes|no" displaylistvalues="Yes|No"/> 
+	</disable_entry>
+	<settings section="Plugin">
+			<setting entryname="plugins" name="MySports" displayname="Plugin Enabled" defaultvalue="yes" type="string" listvalues="yes|no" displaylistvalues="Yes|No" description="Enable / Disable this setting to control if MySports is loaded with MediaPortal." /> 
+			<setting entryname="home" name="MySports" displayname="Listed in Home" defaultvalue="yes" type="string" listvalues="yes|no" displaylistvalues="Yes|No" description="Enable this setting for MySports plugin to appear in the main Home screen menu items." /> 
+			<setting entryname="myplugins" name="MySports" displayname="Listed in My Plugins" defaultvalue="no" type="string" listvalues="yes|no" displaylistvalues="Yes|No" description="Enable this setting for MySports plugin to appear in the Plugins screen menu items." />
+  </settings>
+</extension_settings>

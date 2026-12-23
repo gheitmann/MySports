@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8"-->
+<window>
+  <id>87350</id>
+  <defaultcontrol>31</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <define>#header.label:MySports Livescores</define>
+  <define>#currentmodule:MySports Live Scores</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>BH Sports.jpg</texture>
+      <width>1280</width>
+      <height>720</height>
+      <colordiffuse>90ffffff</colordiffuse>
+    </control>
+    <control>
+      <description>background top overlay</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>853</width>
+      <height>270</height>
+      <texture>overlay_top.png</texture>
+      <colordiffuse>ccffffff</colordiffuse>
+    </control>
+    <control>
+      <description>background selecteditem</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>-15</posX>
+      <posY>65</posY>
+      <width>1350</width>
+      <height>60</height>
+      <texture>general_overlay_selecteditem.png</texture>
+      <colordiffuse>bbffffff</colordiffuse>
+    </control>
+    <control>
+      <description>General Overlay</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>30</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>general_overlay.png</texture>
+    </control>
+    <control>
+      <description>Channels List</description>
+      <type>listcontrol</type>
+      <id>31</id>
+      <posX>100</posX>
+      <posY>200</posY>
+      <width>1100</width>
+      <height>500</height>
+      <textureHeight>100</textureHeight>
+      <textXOff>150</textXOff>
+      <textYOff>30</textYOff>
+      <textXOff2>800</textXOff2>
+      <textYOff2>30</textYOff2>
+      <textalign2>left</textalign2>
+      <textXOff3>500</textXOff3>
+      <font>font15</font>
+      <font2>font15</font2>
+      <font3>font17</font3>
+      <PinIconXOff>100</PinIconXOff>
+      <IconXOff>900</IconXOff>
+      <PinIconHeight>100</PinIconHeight>
+      <PinIconWidth>100</PinIconWidth>
+      <keepaspectratio>true</keepaspectratio>
+      <itemHeight>100</itemHeight>
+      <itemWidth>100</itemWidth>
+      <scrollOffset>2</scrollOffset>
+      <onright>194</onright>
+      <onleft>174</onleft>
+    </control>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+  </controls>
+</window>
+<!--Checksum:5e07f09b7dd8095e1d56dd227d3fd170-->

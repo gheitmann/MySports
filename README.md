@@ -7,11 +7,18 @@ browses sport data from TheSportsDB and imports local sport files.
 
 | Item | Value |
 |---|---|
-| Version | 1.0.0.999 (port package) |
-| Package | `MySports-1.0.0.999-MP139.mpe1`, 812,465 bytes, 97 entries |
+| Version | 1.0.1.1 (port package) |
+| Package | `dist/MySports-1.0.1.1-MP139.mpe1`, 2 payload files, no `%Skin%` entries |
 | Platform | x86 and x64, MediaPortal 1.39 |
-| Client test | x64 and x86: `MySportsPlugin.dll` file version 1.0.0.0 loads and starts; window 87352 (`Window: MySportsPlugin.MySportsPlugin init`) renders under Titan; live `all_sports.php` returns 2 sports (Soccer, Motorsport) displayed in the window; 0 log errors |
+| Client test | x64 and x86: `MySportsPlugin.dll` file version 1.0.0.0 loads and starts; window 87352 (`Window: MySportsPlugin.MySportsPlugin init`) opens on the maintained skins; live `all_sports.php` returns 2 sports (Soccer, Motorsport) |
 | Extension GUID | `c070c5a6-6bd7-4941-83e1-9ae122291a3e` (original) |
+
+## Skins
+
+The package no longer bundles `%Skin%` layouts. The maintained MediaPortal 1.39
+skin packages own the MySports layouts and media (`MySports*.xml`,
+`Media\MySports` and `Media\BH Sports.jpg`). The 1.0.1.1 package ships only
+`%Plugins%\Windows\MySportsPlugin.dll` and `%Base%\extension_settings.xml`.
 
 ## Changes
 
@@ -19,8 +26,9 @@ browses sport data from TheSportsDB and imports local sport files.
   patched with Mono.Cecil for the current TheSportsDB endpoint:
   `https://www.thesportsdb.com/api/v1/json/123/` (old key/HTTP endpoint returned
   HTTP 400; the public test key 123 returns the free sport list).
-- Added the Titan skin group (window XML and media copied from the bundled
-  DefaultWideHD skin); DefaultWide and DefaultWideHD remain included.
+- 1.0.1.0 added per-skin layouts for the selectable 1.39 skins; 1.0.1.1 removes
+  all 840 `%Skin%` entries (and the bundled `Skins/` tree) so the skin packages
+  own the layouts. The plugin binaries are unchanged.
 - No source code for the 1.0.0.0 binary was found; the SVN `Sport` directory
   contains only an earlier draft.
 

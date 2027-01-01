@@ -1,5 +1,13 @@
 # MySports for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/news-a-info/mysports
+- Original author(s): Edalex
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial MediaPortal 1.39 package of **MySports 1.0.0.0** by Edalex. The plugin
 browses sport data from TheSportsDB and imports local sport files.
 
